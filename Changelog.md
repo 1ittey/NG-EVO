@@ -2,6 +2,19 @@
 
 All notable changes to NG-EVO will be documented here.
 
+## [1.3.5] — 2026-11-29
+
+**Save Safety:** Save Safe
+
+### Added
+
+- Added a custom optional interior-brightening ESP under the Lighting tab for users who find interiors too dark.
+
+### Bug Fixes
+
+- Fixed the black video bug.
+- Applied various minor fixes.
+
 ## [1.3.4] — 2026-11-22
 
 **Save Safety:** Save Safe
