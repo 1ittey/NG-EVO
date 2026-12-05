@@ -6,6 +6,10 @@ All notable changes to NG-EVO will be documented here.
 
 **Save Safety:** Save Safe
 
+### Removed
+
+- **[Intro Video High Quality Remake](https://www.nexusmods.com/enderalspecialedition/mods/1184):** Replaces the original low-quality intro video with a high-quality remake.
+
 ### Added
 
 - Added a custom optional interior-brightening ESP under the Lighting tab for users who find interiors too dark.
