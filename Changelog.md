@@ -22,6 +22,9 @@ All notable changes to NG-EVO will be documented here.
 - **A New Beginning — Black Screen:** Finally fixed the persistent black-screen issue during the quest.
 - **The Shortcut (NQ_G_04) — Mal Dal'Loran:** Fixed Mal Dal'Loran failing to move to the player during the quest.
 
+  ### Other Improvements
+- Various additional tweaks, optimizations, and fixes under the hood.
+
 ## [1.3.5] — 2026-11-29
 
 **Save Safety:** Save Safe
