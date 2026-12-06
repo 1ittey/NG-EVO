@@ -2,6 +2,26 @@
 
 All notable changes to NG-EVO will be documented here.
 
+## [1.4.0] — 2026-12-06
+
+**Save Safety:** Save Safe
+
+### Added
+- **Skyrim Priority:** Optimizes process priority to improve game performance.
+- **Phasmalist Necklace Fix:** Makes the Phasmalist Necklace droppable by removing its quest-item status.
+- **Dynamic Footprints:** Adds dynamic footprints, alongside its PBR and Enderal compatibility patches.
+- **Faster Objects:** Improves object-related performance.
+- **Faster Shadows:** Improves shadow rendering performance.
+
+### Changed
+- **Kurmai's Armor:** Replaced with Dwemer Explorer armor.
+- **Pyrean Armor:** Updated the armor model.
+- **Interior Lighting:** Significantly improved interior lighting, with lanterns, candles, and torches now casting light over a much larger radius.
+
+### Bug Fixes
+- **A New Beginning — Black Screen:** Finally fixed the persistent black-screen issue during the quest.
+- **The Shortcut (NQ_G_04) — Mal Dal'Loran:** Fixed Mal Dal'Loran failing to move to the player during the quest.
+
 ## [1.3.5] — 2026-11-29
 
 **Save Safety:** Save Safe
