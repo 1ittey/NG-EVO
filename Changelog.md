@@ -2,6 +2,32 @@
 
 All notable changes to NG-EVO will be documented here.
 
+## [1.4.5] — 2026-12-13
+
+**Save Safety:** Save Safe
+
+### Added
+- **Combat Music Fix:** Fixes issues with combat music playback.
+- **1st Person Vertical Aim Fix:** Fixes vertical aiming issues in first-person.
+- **1st Person Equip Pitch Fix:** Corrects camera pitch issues when equipping weapons in first-person.
+- **Equip Camera Behavior Fixes:** Fixes camera behavior during equipment animations.
+- **Native Unequipping Staves Fix:** Fixes staff unequipping behavior.
+- **(LEAF) Native Looping Equip Animations Fix:** Fixes looping equip animations.
+- **Enderal Crystallised - SevEnderal 1203 1.1 2026:** Adds new crystal visuals.
+
+### Changed
+- Switched from Nemesis to Pandora for animation behavior.
+- Updated Publican's Perch.
+- Added lighting to various crystals.
+- Updated Crash Fix Compendium.
+
+### Road Improvements
+- **Completely reworked Enderal's roads**, removing the bumpy and uneven road chunks throughout the game. A substantial overhaul that makes roads smoother, more practical, and visually appealing.
+
+### Bug Fixes
+- Fixed floating objects in Akropolis.
+- Fixed the Akropolis sky.
+
 ## [1.4.0] — 2026-12-06
 
 **Save Safety:** Save Safe
